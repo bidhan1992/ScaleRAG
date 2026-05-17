@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+langchain
+langgraph
+openai
+redis
+qdrant-client
+opensearch-py
+sentence-transformers
+transformers
+torch
+httpx
+prometheus-client
+python-dotenv
+aiokafka
